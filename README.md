@@ -22,7 +22,7 @@
 
 ## How to use
 
-1. Download `leila.exe` from Releases.
+1. Download `DoomsDay-x64.exe` from Releases.
 2. Open it and pick your game folder.
 3. Press Play.
 
