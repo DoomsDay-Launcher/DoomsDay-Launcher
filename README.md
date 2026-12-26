@@ -1,7 +1,5 @@
 <h1 align="center">DoomsDay-Launcher</h1>
 
-<h2 align="center">Now runs on AMD and NVIDIA cards</h2>
-
 <p align="center">
   <b>Your game on PC with one click.</b><br>
   By tshado.
